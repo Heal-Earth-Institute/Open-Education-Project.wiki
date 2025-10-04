@@ -4,6 +4,7 @@
   - [Principles](Principles)
     - [Design Thinking](Design-Thinking)
     - [Power of Play](Power-of-Play)
+    - [Spiritual Principles](Spiritual Principles)
   - [Skills](Skills)
     - [Creativity](Creativity)
     - [Literacy](Literacy)
